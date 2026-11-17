@@ -11,7 +11,7 @@ None
 
 #### Variables
 
-* `slack_version` [default: `4.53.276`]: Version to install
+* `slack_version` [default: `4.53.287`]: Version to install
 
 ## Dependencies
 
